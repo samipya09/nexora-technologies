@@ -1,24 +1,64 @@
-NEXORA TECHNOLOGIES — WEBSITE PROJECT
+# Nexora Technologies
 
-This is a fictional technology startup website created as a student project.
+A multi-page website project for a fictional technology startup called **Nexora Technologies**. The website presents the company's services, technology solutions, projects, and contact information through a simple and modern web interface.
 
-PAGES
-- index.html       Home / landing page
-- about.html       Company story, mission, and values
-- services.html    Software, AI, and web services
-- solutions.html   Target audiences and use cases
-- projects.html    Three fictional project concepts
-- contact.html     Contact information and demo inquiry form
+## Live Website
 
-HOW TO VIEW
-1. Download and unzip nexora_technologies_website.zip.
-2. Open the folder.
-3. Double-click index.html to open the website in your browser.
-4. Use the navigation menu to visit all six pages.
+[Visit Nexora Technologies](https://samipya09.github.io/nexora-technologies/)
 
-NOTES
-- The contact form uses a mailto link. It prepares an email in the visitor's email application; it does not store or transmit form submissions to a server.
-- hello@nexoratech.example is a fictional example address and should be replaced if you publish the site.
-- Project examples and company details are fictional. Do not present them as real client work.
-- Google Fonts are loaded from the internet. The site still has fallback fonts if unavailable.
-- Before submitting, personalize the wording and design so the final work reflects your own imagination and class requirements.
+## About the Project
+
+Nexora Technologies is a fictional tech startup created as a web development project. The goal was to build a website that introduces a technology-focused company and provides visitors with information about its services, solutions, and projects.
+
+The website is organized into multiple pages with a consistent design and navigation.
+
+## Website Pages
+
+- **Home:** Introduces Nexora Technologies.
+- **About:** Provides information about the company.
+- **Services:** Presents the services offered by the company.
+- **Solutions:** Highlights technology solutions.
+- **Projects:** Showcases project-related information.
+- **Contact:** Provides a contact page for visitors.
+
+## Technologies Used
+
+- **HTML5** – Structure and content of the website.
+- **CSS3** – Styling, layout, and visual design.
+- **JavaScript** – Website functionality and interactive elements.
+
+## Project Structure
+
+```text
+nexora_technologies/
+│
+├── index.html
+├── about.html
+├── services.html
+├── solutions.html
+├── projects.html
+├── contact.html
+├── styles.css
+├── script.js
+└── README.md
+```
+
+## Running the Project Locally
+
+1. Download or clone this repository.
+2. Open the project folder.
+3. Open `index.html` in a web browser.
+4. Navigate through the website using the navigation menu.
+
+No additional software or installation is required to view the website.
+
+## Deployment
+
+The website is published using **GitHub Pages**.
+
+## Author
+
+**Samipya Tiwari**
+
+Computer Science Student  
+Texas State University
